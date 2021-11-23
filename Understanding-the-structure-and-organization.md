@@ -4,4 +4,4 @@ Pay attention to Table of contents, Site map, Navigation menus, and such, this s
 
 Since we appreciate being informed as we consume the information/content, let's keep that in mind, and when it's our turn to present something, we should follow this good practice and be thoughtful about how we might want to organize and structure our information/content.
 
-`On the individual file level, such as HTML, XML, JSON, etc. there's very well defined structure too! Again, structure helps us organize, search, and interpret information so much fater and better.`
+On the individual file level, such as `HTML, XML, JSON`, etc. there's very well defined structure too! Again, structure helps us organize, search, and interpret information so much fater and better.
