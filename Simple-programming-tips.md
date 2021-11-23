@@ -11,10 +11,10 @@
 
 ***
 ### Find your niche
-- infrastructure (OS, DB, mail/web server), system programming
+- infrastructure (OS, DB, mail/web server), system programming (utilities, scripts, automation)
+- runtime environment (env var), VM, VPS
 - general purpose application (creator/maintainer, contributors)
 - modified application/custom-designed app (creator/maintainer, contributors; admin, ops users, HL users)
-- runtime environment (env var), VM, VPS
 - networking protocols
 - distributed computing
 - mobile programming (iOS, Android)
