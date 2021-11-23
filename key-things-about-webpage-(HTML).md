@@ -32,3 +32,6 @@ radio buttons, check boxes, text boxes, submit buttons, etc.
     `</div>`<br />
   `</body>`<br />
 `</html>`<br />
+- Any markup with information about your page would go into the head tag. 
+- Any markup with the content of the page (what displays for a user) would go into the body tag.
+- Metadata elements, such as link, meta, title, and style, typically go inside the head element.
