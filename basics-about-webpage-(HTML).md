@@ -14,6 +14,7 @@ paragraph, link, ordered list, unordered list
 
 radio buttons, check boxes, text boxes, submit buttons, etc.
 
+- note: Comments in HTML start with <!-- and end with a -->
 - note: a good practice would be having a label element and assign the `for` attribute with the value of the >input element's `id`.
 - note: for organization purposes, use `div` (division) as a container to group other elements. 
 - note: Declare the Doctype of an HTML document (HTML5)
@@ -25,13 +26,15 @@ radio buttons, check boxes, text boxes, submit buttons, etc.
 `<!DOCTYPE html>`<br />
 `<html>` <br />
   `<head>`<br />
-    `<meta />`<br />
+   `<meta />`<br />
   `</head>`<br />
   `<body>`<br />
     `<div>`<br />
     `</div>`<br />
   `</body>`<br />
 `</html>`<br />
-- Any markup with information about your page would go into the head tag. 
-- Any markup with the content of the page (what displays for a user) would go into the body tag.
-- Metadata elements, such as link, meta, title, and style, typically go inside the head element.
+- Any markup with **information** about your page would go into the `head` tag. 
+- Any markup with the **content** of the page (what displays for a user) would go into the `body` tag.
+- Metadata elements, such as `link`, `meta`, `title`, and `style`, typically go inside the `head` element.
+- **HTML5** introduces more descriptive HTML tags. These include `main`, `header`, `footer`, `nav`, `video`, `article`, `section` and others.
+- These tags give a descriptive structure to your HTML, make your HTML easier to read, and help with _Search Engine Optimization_ (SEO) and accessibility. 
