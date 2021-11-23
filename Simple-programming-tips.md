@@ -15,5 +15,6 @@
 - env variables, runtime environment, VM, VPS
 - networking protocols
 - distributed computing
-- machine learning AI
+- mobile programming (iOS, Android)
+- machine learning, AI
 - security
