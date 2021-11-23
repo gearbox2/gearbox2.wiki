@@ -13,7 +13,7 @@
 
 ***
 ### Find your niche
-- infrastructure (OS, DB, mail/web server), system programming (utilities, scripts, drivers, automation)
+- infrastructure (OS, DB, mail/web server), system programming (utilities, scripts, automation, drivers, compilers)
 - runtime environment (env var), VM, VPS (AWS, Docker)
 - general purpose application (creator/maintainer, contributors)
 - modified application/custom-designed app (creator/maintainer, contributors; admin, ops users, HL users)
