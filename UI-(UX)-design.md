@@ -24,6 +24,21 @@ Visually, there're 3 panes (containers) horizontally:
 > browser result
 
 ***
+Other minor design elements include:
+- header area
+> search bar
+
+> Home page link
+
+> Menu button
+
+> user profile page
+
+- profile update message bar (can be closed)
+
+- mouse hove-over help pop-up
+
+***
 CLI - Command Line Interface
 
 GUI - Graphical User Interface
