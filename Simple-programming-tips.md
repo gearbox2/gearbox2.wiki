@@ -17,7 +17,7 @@
 - modified application/custom-designed app (creator/maintainer, contributors; admin, ops users, HL users)
 - networking protocols
 - distributed computing
-- mobile App programming (iOS, Android)
+- mobile App programming (iOS, watchOS, Android)
 - machine learning, AI
 - security
-- embedded S/W
+- embedded S/W (FitBit?)
