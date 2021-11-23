@@ -9,6 +9,8 @@
 9. provide APIs for integration
 10. understand compilation error vs runtime error (resource mgmt - multi-threading, dynamic memory allocation)
 
+***
+### Find your niche
 - infrastructure (OS, DB, mail/web server), system programming
 - general purpose application (creator/maintainer, contributors)
 - modified application/custom-designed app (creator/maintainer, contributors; admin, ops users, HL users)
