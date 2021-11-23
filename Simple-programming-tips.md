@@ -1,5 +1,7 @@
 1. clean code
 2. clear documentation
+3. divide & conquer
+3. proof of concept first, refinement later
 3. reuse, reuse, reuse, whenever you can (functions, class, libraries, etc.)
 4. encapsulation, container, compartmentalization (class/libraries)
 5. refactor so that users can configure the app, instead of you changing the actual code
