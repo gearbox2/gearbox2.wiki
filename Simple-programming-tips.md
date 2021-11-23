@@ -25,6 +25,6 @@
 ### Another way to loosely categorize S/W
 - embedded S/W (FitBit?)
 - infrastructure (OS, DB, mail/web server, VM, networking, security)
-- business operations/cross funcitonal (on-premise - ERP/Accounting, CRM/Sales & Marketing, HR, CMS, PLM, git-like collaboration system, etc.)
-- business verticals (manufacturing, finance, marketing, S/W product development, education, healthcare, media & entertainment, travel, etc.)
+- business operations/cross funcitonal (on-premise - ERP/Accounting, CRM/Sales & Marketing, HR, CMS, PLM, git-like collaboration system, work/task mgmt, etc.)
+- business verticals (communications, marketing, finance, S/W product development, education, healthcare, media & entertainment, travel, manufacturing, etc.)
 - add-on/peripheral services (SaaS service provider - background check, D/N registration, hosting, payment solutions, etc.) 
