@@ -15,3 +15,20 @@ paragraph, link, ordered list, unordered list
 radio buttons, check boxes, text boxes, submit buttons, etc.
 
 - note: a good practice would be having a label element and assign the `for` attribute with the value of the >input element's `id`.
+- note: for organization purposes, use `div` (division) as a container to group other elements. 
+- note: Declare the Doctype of an HTML document (HTML5)
+`<!DOCTYPE html>`
+`<html>`
+  `<h1>test</h1>`
+`</html>`
+- note: Define the Header and Body of an HTML document<br />
+`<!DOCTYPE html>`<br />
+`<html>` <br />
+  `<head>`<br />
+    `<meta />`<br />
+  `</head>`<br />
+  `<body>`<br />
+    `<div>`<br />
+    `</div>`<br />
+  `</body>`<br />
+`</html>`<br />
