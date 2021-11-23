@@ -7,4 +7,4 @@
 7. test often / release often (continuous improvement)
 8. clear separation of the core modules & add-ons (plug-ins)
 9. provide APIs for integration
-10. understand compilation error vs runtime error (resource mgmt)
+10. understand compilation error vs runtime error (resource mgmt - multi-threading, dynamic memory allocation)
