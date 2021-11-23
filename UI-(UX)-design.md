@@ -9,38 +9,24 @@ From the [FreeCodeCamp] (https://freecodecamp.org) LMS, you can easily follow wi
 
 Visually, there're 3 panes (containers) horizontally:
 - Left pane
-> lesson instruction
-
-> 3 buttons
-
-> requirements for the test code
-
+> lesson instruction<br />
+> 3 buttons<br />
+> requirements for the test code<br />
 - middle pane
-> test code
-
-> test output
-
+> test code<br />
+> test output<br />
 - right pane
-> browser result
-
+> browser result<br />
 ***
 Other minor design elements include:
 - header area
-> search bar
-
-> Home page link
-
-> Menu button
-
-> user profile page
-
-- profile update message bar (can be closed)
-
-- mouse hove-over help pop-up
-
+> search bar<br />
+> Home page link<br />
+> Menu button<br />
+> user profile page<br />
+- profile update message bar (can be closed)<br />
+- mouse hove-over help pop-up<br />
 ***
-CLI - Command Line Interface
-
-GUI - Graphical User Interface
-
+CLI - Command Line Interface<br />
+GUI - Graphical User Interface<br />
 Must give the design some thoughts, so that users can have a positive experience using it.
