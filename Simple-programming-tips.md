@@ -13,8 +13,8 @@
 
 ***
 ### Find your niche
-- infrastructure (OS, DB, mail/web server), system programming (utilities, scripts, automation, drivers, compilers)
-- runtime environment (env var), VM, VPS (AWS, Docker)
+- system programming (utilities, scripts, automation, drivers, compilers)
+- runtime environment (env var, res mgmt), VM, VPS (AWS, Docker)
 - general purpose application (creator/maintainer, contributors)
 - modified application/custom-designed app (creator/maintainer, contributors; admin, ops users, HL users)
 - networking protocols
@@ -22,4 +22,9 @@
 - mobile App programming (iOS, watchOS, Android)
 - machine learning, AI
 - security
+### Another way to loosely categorize S/W
 - embedded S/W (FitBit?)
+- infrastructure (OS, DB, mail/web server, VM, networking, security)
+- business operations/cross funcitonal (on-premise - ERP/Accounting, CRM/Sales & Marketing, HR, CMS, PLM, SCS, etc.)
+- business verticals (manufacturing, finance, marketing, S/W product development, education, healthcare, media & entertainment, travel, etc.)
+- add-on/peripheral services (SaaS service provider - background check, D/N registration, hosting, payment solutions, etc.) 
