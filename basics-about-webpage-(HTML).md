@@ -10,7 +10,7 @@ Indicates where the main block of content is located on the webpage.
 
 paragraph, link, ordered list, unordered list
 
-4. `dynamic or responsive content` (inside `<form>..</form>`)
+4. `<form>..</form>` (responsive or iterative content)
 
 radio buttons, check boxes, text boxes, submit buttons, etc.
 
