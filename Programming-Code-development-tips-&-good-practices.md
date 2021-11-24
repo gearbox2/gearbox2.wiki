@@ -12,6 +12,7 @@
 9. provide APIs for integration
 10. understand compilation error vs runtime error (resource mgmt - multi-threading, dynamic memory allocation)
 1. dynamically linking (using URL to link a document or executable file to other resources)
+1. use default so that you always have something to fall back on
 
 ***
 ### Find your niche
