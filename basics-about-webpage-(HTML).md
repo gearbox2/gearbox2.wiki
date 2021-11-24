@@ -1,3 +1,5 @@
+### Basic HTML tags:
+
 1. `header`
 
 Title of the webpage, and other properties, see **notes** sections.
@@ -14,11 +16,13 @@ paragraph, link, ordered list, unordered list
 
 radio buttons, check boxes, text boxes, submit buttons, etc.
 
-### Notes
 - Comments in HTML start with `<!--` and end with a `-->`
 - a good practice would be having a `label` element and assign the `for` attribute with the value of the `input` element's `id`.
-- use **[CSS page](https://github.com/gearbox2/gearbox2/wiki/CSS-basics)** (Cascading Style Sheets) to style HTML elements.
 - for organization purposes, use `div` (division) as a container to group other elements. 
+- HTML5 came out in 2014.
+
+### More on HTML tags:
+
 - Declare the Doctype of an HTML document (HTML5)
 `<!DOCTYPE html>`
 `<html>`
@@ -35,8 +39,12 @@ radio buttons, check boxes, text boxes, submit buttons, etc.
     `</div>`<br />
   `</body>`<br />
 `</html>`<br />
+
 - Any markup with **information** about your page would go into the `head` tag. 
 - Any markup with the **content** of the page (what displays for a user) would go into the `body` tag.
 - Metadata elements, such as `link`, `meta`, `title`, and `style`, typically go inside the `head` element.
+- use **[CSS page](https://github.com/gearbox2/gearbox2/wiki/CSS-basics)** (Cascading Style Sheets) to style HTML elements.
+
 - **HTML5** introduces more descriptive HTML tags. These include `main`, `header`, `footer`, `nav`, `video`, `article`, `section` and others.
 - These tags give a descriptive structure to your HTML, make your HTML easier to read, and help with _Search Engine Optimization_ (SEO) and accessibility. 
+- There will be no HTML6. The current HTML5 has become just HTML and will continually be updated with new features without version numbers. It's called “living standard”.
