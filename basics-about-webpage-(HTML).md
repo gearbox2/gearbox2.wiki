@@ -1,6 +1,6 @@
 1. `header`
 
-Title of the webpage.
+Title of the webpage, and other properties, see **notes** sections.
 
 2. `main`
 
@@ -14,15 +14,17 @@ paragraph, link, ordered list, unordered list
 
 radio buttons, check boxes, text boxes, submit buttons, etc.
 
-- note: Comments in HTML start with <!-- and end with a -->
-- note: a good practice would be having a label element and assign the `for` attribute with the value of the >input element's `id`.
-- note: for organization purposes, use `div` (division) as a container to group other elements. 
-- note: Declare the Doctype of an HTML document (HTML5)
+### Notes
+- Comments in HTML start with `<!--` and end with a `-->`
+- a good practice would be having a `label` element and assign the `for` attribute with the value of the `input` element's `id`.
+- use **CSS** (Cascading Style Sheets) to style certain class of elements.
+- for organization purposes, use `div` (division) as a container to group other elements. 
+- Declare the Doctype of an HTML document (HTML5)
 `<!DOCTYPE html>`
 `<html>`
   `<h1>test</h1>`
 `</html>`
-- note: Define the Header and Body of an HTML document<br />
+- Define the Header and Body of an HTML document<br />
 `<!DOCTYPE html>`<br />
 `<html>` <br />
   `<head>`<br />
