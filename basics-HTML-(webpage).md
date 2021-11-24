@@ -24,22 +24,23 @@ radio buttons, check boxes, text boxes, submit buttons, etc.
 ### More on HTML tags:
 
 - Declare the Doctype of an HTML document (HTML5)
-`<!DOCTYPE html>`
-`<html>`
-  `<h1>test</h1>`
-`</html>`
-- Define the Header and Body of an HTML document<br />
-`<!DOCTYPE html>`<br />
-`<html>` <br />
-  `<head>`<br />
-   `<meta />`<br />
-  `</head>`<br />
-  `<body>`<br />
-    `<div>`<br />
-    `</div>`<br />
-  `</body>`<br />
-`</html>`<br />
-
+```html
+<!DOCTYPE html>
+<html>
+  <h1>test</h1>
+</html>
+- Define the Header and Body of an HTML document
+<!DOCTYPE html>
+<html>
+  <head>
+   <meta />
+  </head>
+  <body>
+    <div>
+    </div>
+  </body>
+</html>
+```
 - Any markup with **information** about your page would go into the `head` tag. 
 - Any markup with the **content** of the page (what displays for a user) would go into the `body` tag.
 - Metadata elements, such as `link`, `meta`, `title`, and `style`, typically go inside the `head` element.
