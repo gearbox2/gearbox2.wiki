@@ -1,5 +1,5 @@
 * design considerations
 * structure of sample content
-* tips on certain key concepts
+* [tips on good programming practices](https://github.com/gearbox2/gearbox2/wiki/Programming-Code-development-tips-&-good-practices)
 * tricks for implementing some ideas
 * [Improve Productivity](https://github.com/gearbox2/gearbox2/wiki/On-Productivity..)
