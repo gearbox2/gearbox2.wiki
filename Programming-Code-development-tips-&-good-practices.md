@@ -1,18 +1,18 @@
-1. clean code
-2. clear documentation
+1. _clean_ code
+2. _clear_ documentation
 3. divide & conquer
-3. proof of concept first, refinement later
+3. _**proof of concept**_ first, _refinement_ later
 3. reuse, reuse, reuse, whenever you can (functions, class, libraries, etc.)
+3. _separation_ of code (_bite-size_ easy to work with) & better _organization_ of resources (_grouping_)
 4. encapsulation, container, compartmentalization (class/libraries)
-5. separation & better organization of code and resources
-5. refactor so that users can configure the app, instead of you changing the actual code
-6. incremental & iterative feature development, as opposed to waterfall/big-bang
+5. _refactor_ so that users can configure the app, instead of you changing the actual code
+6. **_incremental_** & **_iterative_** feature development, as opposed to waterfall/big-bang
 7. test often / release often (continuous improvement)
-8. clear separation of the core modules & add-ons (plug-ins)
-9. provide APIs for integration
-10. understand compilation error vs runtime error (resource mgmt - multi-threading, dynamic memory allocation)
-1. dynamically linking (using URL to link a document or executable file to other resources)
-1. use default value/behavior so that you always have something to fall back on
+8. clear _separation_ of the core modules & add-ons (plug-ins)
+9. provide **APIs** for integration
+10. understand _compilation_ error vs _runtime_ error (resource mgmt - multi-threading, dynamic memory allocation)
+1. _dynamically_ linking (using URL to link a document or executable file to other resources)
+1. use **_default_** value/behavior so that you always have something to fall back on
 
 ***
 ### Find your niche
