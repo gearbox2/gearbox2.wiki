@@ -4,7 +4,7 @@ This space will, for now, be dedicated to the learning of web technologies and w
 
 ### Table of Contents:
 
-1. front-end development (HTML, CSS, JS)
+1. front-end development (HTML, CSS, JS - Algorithms, Data Structures, Libraries)
 1. back-end development (APIs & Microservices)
 1. Data Visualization (D3)
 1. Scientific Computing (Python)
