@@ -4,12 +4,14 @@
 3. proof of concept first, refinement later
 3. reuse, reuse, reuse, whenever you can (functions, class, libraries, etc.)
 4. encapsulation, container, compartmentalization (class/libraries)
+5. separation & better organization of code and resources
 5. refactor so that users can configure the app, instead of you changing the actual code
 6. incremental & iterative feature development, as opposed to waterfall/big-bang
 7. test often / release often (continuous improvement)
 8. clear separation of the core modules & add-ons (plug-ins)
 9. provide APIs for integration
 10. understand compilation error vs runtime error (resource mgmt - multi-threading, dynamic memory allocation)
+1. dynamically linking (using URL links to link a document or executable file to other resources)
 
 ***
 ### Find your niche
