@@ -41,3 +41,4 @@ You can create style groups via the following methods:
   margin: 20px 0px 20px 0px;
 }
 ```
+- understand `absolute` versus `relative` units (`px/mm/in` vs. `em/rem`)
