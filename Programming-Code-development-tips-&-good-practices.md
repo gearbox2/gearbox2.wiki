@@ -11,7 +11,7 @@
 8. clear separation of the core modules & add-ons (plug-ins)
 9. provide APIs for integration
 10. understand compilation error vs runtime error (resource mgmt - multi-threading, dynamic memory allocation)
-1. dynamically linking (using URL links to link a document or executable file to other resources)
+1. dynamically linking (using URL to link a document or executable file to other resources)
 
 ***
 ### Find your niche
