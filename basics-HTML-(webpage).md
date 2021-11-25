@@ -36,8 +36,10 @@ radio buttons, check boxes, text boxes, submit buttons, etc.
    <meta />
   </head>
   <body>
-    <div>
-    </div>
+    <main>
+      <div>
+      </div>
+    </main>
   </body>
 </html>
 ```
