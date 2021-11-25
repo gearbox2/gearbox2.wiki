@@ -6,6 +6,8 @@
 * An element's _`border`_ can have different styles based on style, color, width, and radius.
 
 ### notes
-- note that browsers interpret the HTML file sequentially top to bottom. 
+- note that browsers interpret the HTML file _sequentially_ top to bottom. 
+- It doesn't matter which order the classes are listed in the HTML element.
+- However, the order of the class declarations in the `<style>` section is what is important. The second declaration will always take precedence over the first. (browsers read CSS from top to bottom in order of their declaration)
 - Use Clockwise Notation (_`top`_, _`right`_, _`bottom`_, _`left`_) to Specify the Padding of an Element (e.g. `padding: 10px 20px 10px 20px;`)
 - margin works the same (w/ clockwise notation)
