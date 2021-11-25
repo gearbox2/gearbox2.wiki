@@ -47,6 +47,8 @@ radio buttons, check boxes, text boxes, submit buttons, etc.
 - Any markup with the **content** of the page (what displays for a user) would go into the `body` tag.
 - Metadata elements, such as `link`, `meta`, `title`, and `style`, typically go inside the `head` element.
 - use **[CSS page](https://github.com/gearbox2/gearbox2/wiki/CSS-basics)** (Cascading Style Sheets) to style HTML elements.
+- every HTML page has a `body` element, and that its `body` element can also be styled with CSS.
+- you can style your `body` element just like any other HTML element, and all your other elements will inherit your `body` element's styles.
 
 - **HTML5** introduces more descriptive HTML tags. These include `main`, `header`, `footer`, `nav`, `video`, `article`, `section` and others.
 - These tags give a descriptive structure to your HTML, make your HTML easier to read, and help with _Search Engine Optimization_ (SEO) and accessibility. 
