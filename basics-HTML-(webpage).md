@@ -10,7 +10,7 @@ Indicates where the main block of content is located on the webpage.
 
 3. `static content`
 
-paragraph, link, ordered list, unordered list
+header, paragraph, link, ordered list, unordered list
 
 4. `<form>..</form>` (responsive or iterative content)
 
