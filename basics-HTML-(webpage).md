@@ -46,7 +46,7 @@ radio buttons, check boxes, text boxes, submit buttons, etc.
 - Any markup with **information** about your page would go into the `head` tag. 
 - Any markup with the **content** of the page (what displays for a user) would go into the `body` tag.
 - Metadata elements, such as `link`, `meta`, `title`, and `style`, typically go inside the `head` element.
-- use **[CSS page](https://github.com/gearbox2/gearbox2/wiki/CSS-basics)** (Cascading Style Sheets) to style HTML elements.
+- use **[CSS](https://github.com/gearbox2/gearbox2/wiki/CSS-basics)** (Cascading Style Sheets) to style HTML elements.
 - every HTML page has a `body` element, and that its `body` element can also be styled with CSS.
 - you can style your `body` element just like any other HTML element, and all your other elements will inherit your `body` element's styles.
 
