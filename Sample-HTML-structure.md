@@ -3,6 +3,13 @@
 
   <header>
     <h1>Training with Camper Cat</h1>
+    <nav>
+      <ul>
+        <li><a href="#stealth">Stealth &amp; Agility</a></li>
+        <li><a href="#combat">Combat</a></li>
+        <li><a href="#weapons">Weapons</a></li>
+      </ul>
+    </nav>
   </header>
 
   <main>
@@ -24,5 +31,6 @@
       <article><h3>Breadth-first or depth-first in multi-weapon training?</h3></article>
     </section>
   </main>
+  <footer>&copy; 2018 Camper Cat</footer>
 </body>
 ```
