@@ -1,0 +1,1 @@
+As the instruction is delivered in bite-size chunks, easy to follow and understand, it's appropriate for use of training & documentation.
