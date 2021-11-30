@@ -7,23 +7,30 @@
      </form>
 ```
 * ## commonly used elements within HTML form
-  * text input field - `<input type="text" placeholder="this is placeholder text">` (placeholder attribute is optional)
+  * text input field - `<input type="text" placeholder="this is placeholder text">` (see "tips & tricks" for more on placeholder)
   * radio buttons - all related radio buttons should have the `same` name attribute to create a radio button group (so that selecting any single radio button will automatically deselect the other buttons within the same group)
     * use `for` attribute in `<label>` tag and assign it with the value of the associated `<input>` element's `id`
 ```
      <label for="indoor"> 
-       <input id="indoor" type="radio" name="indoor-outdoor">Indoor 
+       <input id="indoor" value="indoor" type="radio" name="indoor-outdoor">Indoor 
      </label>
      <label for="outdoor">
-       <input id="outdoor" type="radio" name="indoor-outdoor">Outdoor 
+       <input id="outdoor" value="outdoor" type="radio" name="indoor-outdoor">Outdoor 
      </label>
 ```
 * ..
   * use checkboxes for questions that may have more than one answer
 ```
-     <label for="loving"><input id="loving" type="checkbox" name="personality"> Loving</label>
-     <label for="lazy"><input id="lazy" type="checkbox" name="personality"> Lazy</label>
-     <label for="energetic"><input id="energetic" type="checkbox" name="personality"> Energetic</label>
+     <label for="loving"><input id="loving" value="loving" type="checkbox" name="personality"> Loving</label>
+     <label for="lazy"><input id="lazy" value="lazy" type="checkbox" name="personality"> Lazy</label>
+     <label for="energetic"><input id="energetic" value="energetic" type="checkbox" name="personality"> Energetic</label>
 ```
-* ## make your input element a required field
-  * by adding the `required` attribute - `<input type="text" required>`
+* form action
+  * In the above examples, you have two radio inputs. When the user submits the form with the indoor option selected, the form data will include the line: `indoor-outdoor=indoor`. This is from the `name` and `value` attributes of the "**indoor**" input.
+
+  * If you omit the value attribute, the submitted form data uses the default value, which is `on`. In this scenario, if the user clicked the "indoor" option and submitted the form, the resulting form data would be `indoor-outdoor=on`, which is not useful. 
+  * So the `value` attribute needs to be set to something to identify the option. This is for both radio buttons and checkboxes.
+
+* ## tips & tricks
+  * make your input element a required field - by adding the `required` attribute, as in `<input type="text" required>`
+  * use `placeholder` attribute to inform user what data is expected for the input field (good practice)
