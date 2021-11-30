@@ -51,7 +51,7 @@
 * ### tips & tricks
   * HTML comment - `<!-- <h1>Hello World</h1> -->` (use <!-- and --> to wrap the portion you want comment out)
   * use `<br>` to add a line break
-  * placeholder (text or link) - use placeholder text (some random text) to test for design and style effect; use "#" for dead link as in `href="#"` 
+  * placeholder (text or link) - use placeholder text (some random text) to test for design and style effect; use "#" for dead link as in `<a href="#">` 
   * use `<div>` (division) to group a set of elements and provide structure
   * HTML elements flow sequentially top to bottom
 
