@@ -1,7 +1,6 @@
-* `<!DOCTYPE html>` tells the browser you're using HTML5 
-* The `main` HTML5 tag helps search engines and other developers find the main content of your page
-* Any markup with `information` about your page would go into the `head` tag. 
-* Any markup with the `content` of the page (what displays for a user) would go into the `body` tag.
+* `<!DOCTYPE html>` tells the browser you're using HTML5. 
+* The `main` HTML5 tag helps search engines and other developers find the main content of your page.
+* Any markup with _information_ related to the document would go into the `head` tag. 
 * Metadata elements, such as `link`, `meta`, `title`, and `style`, typically go inside the `head` element.
 * every HTML page has a `body` element, and that its `body` element can also be styled with CSS. 
 * you can style your `body` element just like any other HTML element, and all your other elements will inherit your `body` element's styles.
