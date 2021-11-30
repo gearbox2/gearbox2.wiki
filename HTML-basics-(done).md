@@ -24,7 +24,7 @@
        <li>list item 2</li>
      </ol>
 ```
-* ### [HTML - form element](https://github.com/gearbox2/gearbox2/wiki/HTML-form)
+* [HTML - form element](https://github.com/gearbox2/gearbox2/wiki/HTML-form)
 
 * ### bonus points
   * add a link to your image - embed your image within an `<a>` element
