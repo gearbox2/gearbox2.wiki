@@ -29,8 +29,9 @@
   * In the above examples, you have two radio inputs. When the user submits the form with the indoor option selected, the form data will include the line: `indoor-outdoor=indoor`. This is from the `name` and `value` attributes of the "**indoor**" input.
 
   * If you omit the value attribute, the submitted form data uses the default value, which is `on`. In this scenario, if the user clicked the "indoor" option and submitted the form, the resulting form data would be `indoor-outdoor=on`, which is not useful. 
-  * So the `value` attribute needs to be set to something to identify the option. This is for both radio buttons and checkboxes.
+  * So the `value` attribute needs to be set to something to identify the option. This is true for both radio buttons and checkboxes.
 
 * ## tips & tricks
   * make your input element a required field - by adding the `required` attribute, as in `<input type="text" required>`
+  * set a checkbox or radio button to be checked by default - by using the `checked` attribute.
   * use `placeholder` attribute to inform user what data is expected for the input field (good practice)
