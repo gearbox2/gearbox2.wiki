@@ -3,7 +3,7 @@
 * ### Some basic concepts
   * HTML tag - `<p>`This is a paragraph.`</p>` (`<p>` and `</p>` are HTML tags)
   * HTML element - `<p>`This is a paragraph.`</p>` (this whole thing is a paragraph element)
-  * HTML attribute - `<p style="color: blue;">`test`</p>` (style="color: blue;" is an HTML attribute)
+  * HTML attribute - `<p style="color: blue;">`test`</p>` (`style` is an HTML attribute; also inline CSS code)
 
 * ### key elements
   * `h1, h2, ..., h6` - main heading (**h1**) and different level of sub-headings, also provide _structure_ for the content (text)
