@@ -6,7 +6,7 @@
   * HTML attribute - `<p style="color: blue;">`test`</p>` (style="color: blue;" is an HTML attribute)
 
 * ### key elements
-  * h1, h2, ..., h6 - headings, also provide structure for the content (text)
+  * h1, h2, ..., h6 - main heading (h1) and different level of sub-headings, also provide structure for the content (text)
   * image - `<img src="https://www.mysite.com/my-image.jpg" alt="">` 
   * link - `<a href="https://www.mysite.com">anchor text</a>` (use the anchor element)
   * bullet list/unordered list - 
@@ -44,11 +44,16 @@
      </iframe>
 ```
 * ..
-  * HTML5 elements - main, header, footer, nav, video, article, section
+  * HTML5 elements - `main, header, footer, nav, video, article, section` and others
+    * these tags give a descriptive structure to your HTML, make your HTML easier to read
+    * help with Search Engine Optimization (SEO) and accessibility.
 
 * ### tips & tricks
   * HTML comment - `<!-- <h1>Hello World</h1> -->` (use <!-- and --> to wrap the portion you want comment out)
   * placeholder (text or link) - use placeholder text (some random text) to test for design and style effect; use "#" for dead link as in `href="#"` 
+  * use `<div>` (division) to group a set of elements and provide structure.
+  - a good practice would be having a `label` element and assign the `for` attribute with the value of the `input` element's `id`.
+-  
 
 * ### additional info
   * https://www.w3schools.com/html/
