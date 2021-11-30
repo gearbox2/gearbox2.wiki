@@ -6,7 +6,12 @@
   * HTML attribute - `<p style="color: blue;">`test`</p>` (style="color: blue;" is an HTML attribute)
 
 * ### key elements
-  * h1, h2, ..., h6 - main heading (h1) and different level of sub-headings, also provide structure for the content (text)
+  * `h1, h2, ..., h6` - main heading (**h1**) and different level of sub-headings, also provide _structure_ for the content (text)
+    * It is important for the heading tags to have semantic meaning and relate to each other (not just for their size values).
+      * _Semantic meaning_ means that the tag you use around content indicates the `type` of information it contains.
+      * Each page should always have one (and only one) **h1** element, which is the _main subject_ of your content. 
+      * The headings are used in part by search engines to understand the topic of the page.
+
   * image - `<img src="https://www.mysite.com/my-image.jpg" alt="">` 
   * link - `<a href="https://www.mysite.com">anchor text</a>` (use the anchor element)
   * bullet list/unordered list - 
