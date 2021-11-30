@@ -1,14 +1,22 @@
-# Welcome to the gearbox2 wiki!
+# Welcome to the Web design & development wiki!
 
-This space will, for now, be dedicated to the <strong>learning</strong> of web technologies and web development.
+This space contains personal notes pertaining to the <strong>learning</strong> of web technologies and web development, based on freeCodeCamp curriculum.
 
-### Table of Contents:
+## Table of Contents:
 
-1. _front-end_ development (HTML, CSS, JS - Algorithms, Data Structures, Libraries)
-1. _back-end_ development (APIs & Microservices)
-1. Data Visualization (**D3**)
-1. Scientific Computing (_Python_)
-1. Data Analysis (_Python_)
-1. **QA** (Chai)
-1. Information Security
-1. Macine Learning
+* ### _front-end_ development 
+  * HTML
+  * CSS
+  * JavaScript 
+* ### _back-end_ development 
+  * APIs & Microservices
+* ### Data Visualization 
+  * D3, JSON
+* ### Quality Assurance 
+  * Chai
+* ### Scientific Computing 
+  * Python
+* ### Data Analysis 
+  * Python
+* ### Information Security
+* ### Macine Learning
