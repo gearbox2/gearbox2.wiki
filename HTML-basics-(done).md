@@ -55,5 +55,6 @@
   * use `<div>` (division) to group a set of elements and provide structure
   * HTML elements flow sequentially top to bottom
 
+* [sample HTML structure](https://github.com/gearbox2/gearbox2/wiki/Sample-HTML-structure-(done))
 * ### additional info
   * https://www.w3schools.com/html/
