@@ -1,10 +1,11 @@
-* `<!DOCTYPE html>` tells the browser you're using HTML5. 
+* `<!DOCTYPE html>` tells the browser you're using HTML5 (which came out in 2014). 
 * The `main` HTML5 tag helps search engines and other developers find the main content of your page.
 * Any markup with _information_ related to the document would go into the `head` tag. 
-* Metadata elements, such as `link`, `meta`, `title`, and `style`, typically go inside the `head` element.
-* every HTML page has a `body` element, and that its `body` element can also be styled with CSS. 
+  * metadata elements, such as `link`, `meta`, `title`, and `style`, typically go inside the `head` element.
 * you can style your `body` element just like any other HTML element, and all your other elements will inherit your `body` element's styles.
-* trivia: HTML5 came out in 2014.
+* Note: The `section` element is also new with HTML5, and has a slightly different semantic meaning than `article`. An `article` is for _standalone content_, and a `section` is for _grouping thematically related content_. 
+  *They can be used within each other, as needed. For example, if a book is the `article`, then each chapter is a `section`. When there's no relationship between groups of content, then use a `div`.
+
 ```html
 <!--
 This is a simple html document. 
