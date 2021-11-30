@@ -1,4 +1,4 @@
-# HTML - the structure & layout of the content
+# HTML - structure & layout of the content
 
 * ### Some basic concepts
   * HTML tag - `<p>`This is a paragraph.`</p>` (`<p>` and `</p>` are HTML tags)
@@ -10,7 +10,7 @@
   * image - `<img src="https://www.mysite.com/my-image.jpg" alt="">` 
   * link - `<a href="https://www.mysite.com">anchor text</a>` (use the anchor element)
   * bullet list/unordered list - 
-```html
+```
      <ul>
        <li>list item</li>
        <li>another list item</li>
@@ -18,7 +18,7 @@
 ```
 * ..
   * ordered list - 
-```html
+```
      <ol>
        <li>list item 1</li>
        <li>list item 2</li>
@@ -36,7 +36,7 @@
 ```
 * ..
   * add video to your webpage - 
-```html 
+``` 
      <iframe id="video" height="315"
         src="https://www.youtube-nocookie.com/embed/y8Yv4pnO7qc?rel=0&amp;controls=0&amp;showinfo=0"
         frameborder="0"
