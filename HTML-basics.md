@@ -50,10 +50,10 @@
 
 * ### tips & tricks
   * HTML comment - `<!-- <h1>Hello World</h1> -->` (use <!-- and --> to wrap the portion you want comment out)
+  * use <br> to add a line break
   * placeholder (text or link) - use placeholder text (some random text) to test for design and style effect; use "#" for dead link as in `href="#"` 
-  * use `<div>` (division) to group a set of elements and provide structure.
-  - a good practice would be having a `label` element and assign the `for` attribute with the value of the `input` element's `id`.
--  
+  * use `<div>` (division) to group a set of elements and provide structure
+  * HTML elements flow sequentially top to bottom
 
 * ### additional info
   * https://www.w3schools.com/html/
