@@ -1,4 +1,9 @@
 ```html
+<!--
+  <!DOCTYPE html> tells the browser you're using HTML5
+-->
+<!DOCTYPE html>
+<html>
 <body>
 
   <header>
@@ -32,5 +37,7 @@
     </section>
   </main>
   <footer>&copy; 2018 Camper Cat</footer>
+
 </body>
+</html>
 ```
