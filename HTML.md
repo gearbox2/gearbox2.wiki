@@ -8,9 +8,18 @@
 * ### key elements
   * h1, h2, ..., h6 - headings, also provide structure for the content (text)
   * image - `<img src="https://www.mysite.com/my-image.jpg" alt="">` 
+  * link - `<a href="https://www.mysite.com">anchor text</a>` (use the anchor element)
 
-* ### bonus elements
-  * video - 
+
+* ### bonus points
+  * add a link to your image - embed your image within an `<a>` element
+  * use an internal anchor link, to jump to its target element:
+```
+     <a href="#footer">Go to footer</a>
+       ...
+     <footer id="footer">Contacts</footer>
+```
+  * add video to your webpage - 
 ```html 
      <iframe id="video" height="315"
         src="https://www.youtube-nocookie.com/embed/y8Yv4pnO7qc?rel=0&amp;controls=0&amp;showinfo=0"
@@ -19,6 +28,10 @@
      </iframe>
 ```
 main, header, footer, nav, video, article, section
+
 * ### tips & tricks
   * HTML comment - `<!-- <h1>Hello World</h1> -->` (use <!-- and --> to wrap the portion you want comment out)
   * placeholder (text or link) - use placeholder text (some random text) to test for design and style effect; use "#" for dead link as in `href="#"` 
+
+* ### additional info
+  * https://www.w3schools.com/html/
