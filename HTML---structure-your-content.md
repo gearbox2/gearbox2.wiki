@@ -17,9 +17,7 @@ header, paragraph, link, ordered list, unordered list
 * input elements - radio buttons, check boxes, text boxes, 
 * submit buttons, etc.
 
-- Comments in HTML start with `<!--` and end with a `-->`
-- a good practice would be having a `label` element and assign the `for` attribute with the value of the `input` element's `id`.
-- for organization purposes, use `div` (division) as a container to group other elements. 
+5. trivia
 - HTML5 came out in 2014.
 
 ### More on HTML tags:
