@@ -21,9 +21,15 @@
 * ..
   * use checkboxes for questions that may have more than one answer
 ```
-     <label for="loving"><input id="loving" value="loving" type="checkbox" name="personality"> Loving</label>
-     <label for="lazy"><input id="lazy" value="lazy" type="checkbox" name="personality"> Lazy</label>
-     <label for="energetic"><input id="energetic" value="energetic" type="checkbox" name="personality"> Energetic</label>
+     <label for="loving">
+       <input id="loving" value="loving" type="checkbox" name="personality"> Loving
+     </label>
+     <label for="lazy">
+       <input id="lazy" value="lazy" type="checkbox" name="personality"> Lazy
+     </label>
+     <label for="energetic">
+       <input id="energetic" value="energetic" type="checkbox" name="personality"> Energetic
+     </label>
 ```
 * form action
   * In the above examples, you have two radio inputs. When the user submits the form with the indoor option selected, the form data will include the line: `indoor-outdoor=indoor`. This is from the `name` and `value` attributes of the "**indoor**" input.
