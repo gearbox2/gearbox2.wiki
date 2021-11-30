@@ -8,13 +8,14 @@ Title of the webpage, and other properties, see **notes** sections.
 
 Indicates where the main block of content is located on the webpage.
 
-3. `static content`
+3. `static content` - blog posts or static portion of a webpage
 
 header, paragraph, link, ordered list, unordered list
 
-4. `<form>..</form>` (responsive or iterative content)
+4. `<form>..</form>` (form is typically used to collect user data, such as survey or registration form)
 
-radio buttons, check boxes, text boxes, submit buttons, etc.
+* input elements - radio buttons, check boxes, text boxes, 
+* submit buttons, etc.
 
 - Comments in HTML start with `<!--` and end with a `-->`
 - a good practice would be having a `label` element and assign the `for` attribute with the value of the `input` element's `id`.
