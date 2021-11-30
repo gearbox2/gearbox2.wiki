@@ -23,4 +23,6 @@ You can apply this `class` to an HTML element like this: `<h2 class="blue-text">
 * Note that in your CSS style element, class names start with a period. In your HTML elements' class attribute, the class name does not include the period. 
 * Classes allow you to use the same CSS styles on multiple HTML elements. 
 * For example, you can apply the `blue-text class` to a `p` element like this: 
-`<p class="blue-text">a paragraph</p>`.
+```
+     <p class="blue-text">a paragraph</p>
+```
