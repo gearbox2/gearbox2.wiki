@@ -9,7 +9,22 @@
   * h1, h2, ..., h6 - headings, also provide structure for the content (text)
   * image - `<img src="https://www.mysite.com/my-image.jpg" alt="">` 
   * link - `<a href="https://www.mysite.com">anchor text</a>` (use the anchor element)
-
+  * bullet list/unordered list - 
+```html
+     <ul>
+       <li>list item</li>
+       <li>another list item</li>
+     </ul>
+```
+* ..
+  * ordered list - 
+```html
+     <ol>
+       <li>list item 1</li>
+       <li>list item 2</li>
+     </ol>
+```
+* ### HTML form
 
 * ### bonus points
   * add a link to your image - embed your image within an `<a>` element
@@ -19,6 +34,7 @@
        ...
      <footer id="footer">Contacts</footer>
 ```
+* ..
   * add video to your webpage - 
 ```html 
      <iframe id="video" height="315"
@@ -27,7 +43,8 @@
         allowfullscreen>
      </iframe>
 ```
-main, header, footer, nav, video, article, section
+* ..
+  * HTML5 elements - main, header, footer, nav, video, article, section
 
 * ### tips & tricks
   * HTML comment - `<!-- <h1>Hello World</h1> -->` (use <!-- and --> to wrap the portion you want comment out)
