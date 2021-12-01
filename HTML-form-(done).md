@@ -10,7 +10,7 @@
   * text input field - `<input type="text" placeholder="this is placeholder text">` (see "tips & tricks" for more on placeholder)
   * radio buttons - all related radio buttons should have the `same` name attribute to create a radio button group (so that selecting any single radio button will automatically deselect the other buttons within the same group)
     * use `for` attribute in `<label>` tag and assign it with the value of the associated `<input>` element's `id`
-```
+```html
      <label for="indoor"> 
        <input id="indoor" value="indoor" type="radio" name="indoor-outdoor">Indoor 
      </label>
@@ -20,7 +20,7 @@
 ```
 * ..
   * use checkboxes for questions that may have more than one answer
-```
+```html
      <label for="loving">
        <input id="loving" value="loving" type="checkbox" name="personality"> Loving
      </label>
