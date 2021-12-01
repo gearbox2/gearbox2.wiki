@@ -5,7 +5,7 @@ This space contains personal notes pertaining to the <strong>learning</strong> o
 ## Table of Contents:
 
 * ### _front-end_ development 
-  * [HTML](https://github.com/gearbox2/gearbox2/wiki/HTML---basics)
+  * [HTML](https://github.com/gearbox2/gearbox2/wiki/HTML-basics)
   * [CSS](https://github.com/gearbox2/gearbox2/wiki/CSS-contents)
   * JavaScript 
 * ### _back-end_ development 
