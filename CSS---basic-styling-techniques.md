@@ -26,6 +26,8 @@ You can apply this `class` to an HTML element like this: `<h2 class="blue-text">
 ```
      <p class="blue-text">a paragraph</p>
 ```
+* You can apply multiple classes to an element using its `class` attribute, by separating each class name with a space.
+
 Next method is to use the `id` selector to style an element (which has its `id` attribute set to `form-element-1`):
 ```
      <style>
