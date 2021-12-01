@@ -30,8 +30,6 @@
        <li>list item 2</li>
      </ol>
 ```
-* [HTML - form](https://github.com/gearbox2/gearbox2/wiki/HTML-form) (for collecting _user input/data_ and send it somewhere for processing)
-
 * ### bonus points
   * add a link to your image - embed your image `<img>` within an `<a>` element
 ```html
@@ -59,6 +57,8 @@
   * HTML5 elements - `main, header, footer, nav, video, article, section` and others
     * these tags give a descriptive structure to your HTML, make your HTML easier to read
     * help with Search Engine Optimization (SEO) and accessibility.
+
+* ###[HTML - form](https://github.com/gearbox2/gearbox2/wiki/HTML-form) (for collecting _user input/user data_ and send it somewhere for processing)
 
 * ### tips & tricks
   * HTML comment - `<!-- <h1>Hello World</h1> -->` (use <!-- and --> to wrap the portion you want comment out)
