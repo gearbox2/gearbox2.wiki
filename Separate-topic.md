@@ -9,3 +9,5 @@
 * ### [on changes](https://github.com/gearbox2/gearbox2/wiki/Embrace-the-change,-be-ready-for-the-change..)
 
 * ### [on assumptions](https://github.com/gearbox2/gearbox2/wiki/Know-your-assumptions,-limitations,-and-exceptions!)
+
+* ### [on structure](https://github.com/gearbox2/gearbox2/wiki/Understanding-the-structure-and-organization)
