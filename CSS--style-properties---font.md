@@ -1,4 +1,4 @@
-There are basic style properties that you can use to change the font, color, and spacing of an element, for a start.
+There are basic style properties that you can use to change the font, color, and spacing of an element.
 
 ### front size & front family
 * font-size
