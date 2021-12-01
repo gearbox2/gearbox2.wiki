@@ -31,7 +31,7 @@
        <input id="energetic" value="energetic" type="checkbox" name="personality"> Energetic
      </label>
 ```
-* form action
+* ## form action
   * In the above examples, you have two radio inputs. When the user submits the form with the indoor option selected, the form data will include the line: `indoor-outdoor=indoor`. This is from the `name` and `value` attributes of the "**indoor**" input.
 
   * If you omit the value attribute, the submitted form data uses the default value, which is `on`. In this scenario, if the user clicked the "indoor" option and submitted the form, the resulting form data would be `indoor-outdoor=on`, which is not useful. 
