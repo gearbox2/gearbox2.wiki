@@ -43,6 +43,6 @@ A few words about the element `id`:
 * An `id` is not reusable and should only be applied to one element. 
 * An `id` also has a higher specificity (importance) than a class.
   * So if both are applied to the same element and have conflicting styles, the styles of the `id` will be applied.
-* You can use `id` to select and modify specific elements using JavaScript.
+* You can use `id` to select and modify specific elements using _JavaScript_.
 * `id` attributes should be unique, even though browsers won't enforce this. 
 
