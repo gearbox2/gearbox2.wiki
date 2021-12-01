@@ -5,7 +5,7 @@ All HTML elements are essentially little rectangles. Three important properties 
   * This essentially expands the element, if there's enough space in its parent element.
   * CSS allows you to control the padding of all four individual sides of an element with `padding-top`, `padding-right`, `padding-bottom`, and `padding-left`.
   * short-hand notation: `padding: 10px 20px 10px 20px;`
-    *These four values work like a clock: top, right, bottom, left, and will produce the exact same result as using the side-specific padding instructions.
+    * These four values work like a clock: top, right, bottom, left, and will produce the exact same result as using the side-specific padding instructions.
 
 <br>
 
@@ -14,3 +14,5 @@ All HTML elements are essentially little rectangles. Three important properties 
   * This essentially shrinks the element. (would there be conflict if the element's children size is too big for it to contain?)
   * If you set an element's margin to a negative value, the element will grow larger.
   * CSS allows you to control the margin of all four individual sides of an element with `margin-top`, `margin-right`, `margin-bottom`, and `margin-left`.
+  * `margin: 10px 20px 10px 20px;`
+    * These four values work like a clock: top, right, bottom, left.
