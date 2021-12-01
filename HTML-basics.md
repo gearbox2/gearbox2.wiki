@@ -58,7 +58,7 @@
     * these tags give a descriptive structure to your HTML, make your HTML easier to read
     * help with Search Engine Optimization (SEO) and accessibility.
 
-* ### [HTML - form](https://github.com/gearbox2/gearbox2/wiki/HTML-form) (for collecting _user input/user data_ and send it somewhere for processing)
+* ### [HTML form](https://github.com/gearbox2/gearbox2/wiki/HTML-form) (for collecting _user input/user data_ and send it somewhere for processing)
 
 * ### tips & tricks
   * HTML comment - `<!-- <h1>Hello World</h1> -->` (use <!-- and --> to wrap the portion you want comment out)
