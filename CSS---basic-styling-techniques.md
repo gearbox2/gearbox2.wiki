@@ -42,5 +42,5 @@ Last, you can use the [attr=value] attribute selector to style and element:
        }
      </style>
 ```
-* In the above code, you have styled the margins for all the radio buttons.
+* In the above code, you have styled the margins for all the _radio buttons_.
 * You can create a style for all the checkboxes, by using `[type='checkbox']` in the style block.
