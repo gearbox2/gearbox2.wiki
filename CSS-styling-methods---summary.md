@@ -1,9 +1,8 @@
-You can create style groups via the following methods:
-* `tag` (`<p>`, `<h2>`, etc.)
+You can create CSS style using the following methods:
+* `tag` selector
 * `class` selector
 * `id` selector
 * `attribute` selector
-
 
 ***
 
@@ -31,14 +30,19 @@ You can create style groups via the following methods:
   background-color: green;
 }
 ```
-- example of **id** being applied to `h2` element:
-`<h2 id="cat-photo-element">`
-- An id is not reusable and should only be applied to one element. An id also has a higher specificity (importance) than a class so if both are applied to the same element and have conflicting styles, the styles of the id will be applied.
-
 - example of **attribute** selector:
 ```html
 [type='radio'] {
   margin: 20px 0px 20px 0px;
 }
 ```
-- understand `absolute` versus `relative` units (`px/mm/in` vs. `em/rem`)
+
+***
+
+A few words about the element `id`:
+* An `id` is not reusable and should only be applied to one element. 
+* An `id` also has a higher specificity (importance) than a class.
+  * So if both are applied to the same element and have conflicting styles, the styles of the `id` will be applied.
+* You can use `id` to select and modify specific elements using JavaScript.
+* `id` attributes should be unique, even though browsers won't enforce this. 
+
