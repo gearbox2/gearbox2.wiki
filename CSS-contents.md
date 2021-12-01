@@ -1,5 +1,5 @@
-* ### [CSS basic style techniques]
+* ### [CSS basic style techniques](https://github.com/gearbox2/gearbox2/wiki/CSS---basic-styling-techniques)
   * #### [CSS font style](https://github.com/gearbox2/gearbox2/wiki/CSS--font-style)
   * #### [CSS spacing style](https://github.com/gearbox2/gearbox2/wiki/CSS--spacing-style)
-  * #### [CSS style examples - style an image](https://github.com/gearbox2/gearbox2/wiki/CSS-style-examples--(using-class-selector-to-style-an-image)
-* ### [CSS style methods summary]
+  * #### [CSS style examples - style an image](https://github.com/gearbox2/gearbox2/wiki/CSS-style-examples--(using-class-selector-to-style-an-image))
+* ### [CSS style methods summary](https://github.com/gearbox2/gearbox2/wiki/CSS-styling-methods---summary)
