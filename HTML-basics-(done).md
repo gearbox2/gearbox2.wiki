@@ -16,7 +16,7 @@
   * link - `<a href="https://www.mysite.com" target="_blank">anchor text</a>` 
     * The anchor `target` attribute with the value of `“_blank”` opens the linked document in a new window or tab.
   * bullet list/unordered list - 
-```
+```html
      <ul>
        <li>list item</li>
        <li>another list item</li>
@@ -24,7 +24,7 @@
 ```
 * ..
   * ordered list - 
-```
+```html
      <ol>
        <li>list item 1</li>
        <li>list item 2</li>
@@ -35,14 +35,14 @@
 * ### bonus points
   * add a link to your image - embed your image within an `<a>` element
   * use an internal anchor link, to jump to its target element:
-```
+```html
      <a href="#footer">Go to footer</a>
        ...
      <footer id="footer">Contacts</footer>
 ```
 * ..
   * add video to your webpage - 
-``` 
+``` html
      <iframe id="video" height="315"
         src="https://www.youtube-nocookie.com/embed/y8Yv4pnO7qc?rel=0&amp;controls=0&amp;showinfo=0"
         frameborder="0"
