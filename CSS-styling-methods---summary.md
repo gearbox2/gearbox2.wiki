@@ -1,12 +1,12 @@
 You can create CSS style using the following methods:
-* `tag` selector
+* `element/tag` selector
 * `class` selector
 * `id` selector
 * `attribute` selector
 
 ***
 
-- example of **tag** selector:
+- example of **element/tag** selector:
 ```html
  p {
     font-size: 16px;
