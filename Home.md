@@ -6,7 +6,7 @@ This space contains personal notes pertaining to the <strong>learning</strong> o
 
 * ### _front-end_ development 
   * [HTML](https://github.com/gearbox2/gearbox2/wiki/HTML---basics)
-  * CSS
+  * [CSS](https://github.com/gearbox2/gearbox2/wiki/CSS-contents)
   * JavaScript 
 * ### _back-end_ development 
   * APIs & Microservices
