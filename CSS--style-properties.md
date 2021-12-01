@@ -1,4 +1,6 @@
 There are basic style properties that you can use to change the font, color, and spacing of an element, for a start.
+
+### front size & front family
 * font-size
 ```html
      h1 {
@@ -30,6 +32,7 @@ You can use this _custom font_ in the `CSS style block` like so:
 ```
 Also used on `rel="preload"` link types, to make sure the browser only downloads file types that it supports.
 
+### font degrading / default font
 When one font isn't available, you can tell the browser to "degrade" to another font. There are several default fonts that are available in all browsers. These generic font families include `monospace`, `serif` and `sans-serif`.  
 ```
      font-family: FAMILY_NAME, GENERIC_NAME;
