@@ -39,6 +39,7 @@
        <img src="https://www.mysite.com/my-image.jpg" alt="">
      </a>
 ```
+* ..
   * use an internal anchor link, to jump to its target element:
 ```html
      <a href="#footer">Go to footer</a>
