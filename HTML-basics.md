@@ -35,7 +35,9 @@
 * ### bonus points
   * add a link to your image - embed your image `<img>` within an `<a>` element
 ```html
-     <a href="https://www.mysite.com" target="_blank"><img src="https://www.mysite.com/my-image.jpg" alt=""></a>
+     <a href="https://www.mysite.com" target="_blank">
+       <img src="https://www.mysite.com/my-image.jpg" alt="">
+     </a>
 ```
   * use an internal anchor link, to jump to its target element:
 ```html
@@ -63,8 +65,7 @@
   * placeholder (text or link) - use placeholder text (some random text) to test for design and style effect; use "#" for dead link as in `<a href="#">` 
   * use `<div>` (division) to group a set of elements and provide structure
   * HTML elements flow sequentially top to bottom
-
-* [sample HTML structure](https://github.com/gearbox2/gearbox2/wiki/Sample-HTML-structure)
+  * [sample HTML structure](https://github.com/gearbox2/gearbox2/wiki/Sample-HTML-structure)
 
 * ### additional info
   * https://www.w3schools.com/html/
