@@ -1,4 +1,4 @@
-## Desgin philosopies from various OSS documentations (e.g. PmWiki):
+## Desgin philosophies from various OSS documentations (e.g. PmWiki):
 
 1. <b>Favor Writers over Readers</b>
 - For a collaborative authoring system of hyperlinked documents, it's hard enough to get people (including PM) to contribute written material; making authors deal with HTML markup and linking issues places more obstacles to active contribution. So, PmWiki aims to make it easier to author documents, even if doing so limits the types of documents being authored. 
