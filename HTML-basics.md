@@ -30,7 +30,7 @@
        <li>list item 2</li>
      </ol>
 ```
-* [HTML - form](https://github.com/gearbox2/gearbox2/wiki/HTML-form)
+* [HTML - form](https://github.com/gearbox2/gearbox2/wiki/HTML-form) (for collecting user data and send it somewhere for processing)
 
 * ### bonus points
   * add a link to your image - embed your image `<img>` within an `<a>` element
