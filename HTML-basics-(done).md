@@ -13,7 +13,8 @@
       * The headings are used in part by search engines to understand the topic of the page.
 
   * image - `<img src="https://www.mysite.com/my-image.jpg" alt="">` 
-  * link - `<a href="https://www.mysite.com">anchor text</a>` (use the anchor element)
+  * link - `<a href="https://www.mysite.com" target="_blank">anchor text</a>` 
+    * The anchor `target` attribute with the value of `“_blank”` opens the linked document in a new window or tab.
   * bullet list/unordered list - 
 ```
      <ul>
