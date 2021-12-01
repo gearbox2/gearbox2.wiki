@@ -1,6 +1,6 @@
 # HTML - structure & layout of the content
 
-* ### Some basic concepts
+* ### some basic concepts
   * HTML tag - `<p>`This is a paragraph.`</p>` (`<p>` and `</p>` are HTML tags)
   * HTML element - `<p>`This is a paragraph.`</p>` (this whole thing is a paragraph element)
   * HTML attribute - `<p style="color: blue;">`test`</p>` (`style` is an HTML attribute; also inline CSS code)
@@ -33,7 +33,10 @@
 * [HTML - form](https://github.com/gearbox2/gearbox2/wiki/HTML-form)
 
 * ### bonus points
-  * add a link to your image - embed your image within an `<a>` element
+  * add a link to your image - embed your image `<img>` within an `<a>` element
+```html
+     <a href="https://www.mysite.com" target="_blank"><img src="https://www.mysite.com/my-image.jpg" alt=""></a>
+```
   * use an internal anchor link, to jump to its target element:
 ```html
      <a href="#footer">Go to footer</a>
@@ -61,6 +64,7 @@
   * use `<div>` (division) to group a set of elements and provide structure
   * HTML elements flow sequentially top to bottom
 
-* [sample HTML structure](https://github.com/gearbox2/gearbox2/wiki/Sample-HTML-structure-(done))
+* [sample HTML structure](https://github.com/gearbox2/gearbox2/wiki/Sample-HTML-structure)
+
 * ### additional info
   * https://www.w3schools.com/html/
