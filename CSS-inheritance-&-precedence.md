@@ -76,8 +76,8 @@ The above code will show the text in white.
 
 In many situations, you will use CSS libraries. These may accidentally override your own CSS. So when you absolutely need to be sure that an element has specific CSS, you can use `!important`.
 ```html
-.pink-text {
-    color: pink !important;
-  }
+       .pink-text {
+         color: pink !important;
+       }
 ```
 Use `!important` to override all other styles!
