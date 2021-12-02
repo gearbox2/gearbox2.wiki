@@ -70,22 +70,14 @@ The above code will render the text in orange.
 
 Inline styles will override all the other style declaration (`body`, `class`, `id`).
 ```html
-     <style>
-       body {
-         background-color: black;
-         font-family: monospace;
-         color: green;
-       }
-       #orange-text {
-         color: orange;
-       }
-       .pink-text {
-         color: pink;
-       }
-       .blue-text {
-         color: blue;
-       }
-     </style>
      <h1 style="color: white" id="orange-text" class="pink-text blue-text">Hello World!</h1>
 ```
 The above code will show the text in white.
+
+In many situations, you will use CSS libraries. These may accidentally override your own CSS. So when you absolutely need to be sure that an element has specific CSS, you can use `!important`.
+```html
+.pink-text {
+    color: pink !important;
+  }
+```
+Use `!important` to override all other styles!
