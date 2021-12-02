@@ -65,3 +65,25 @@ The `id` attribute will always take precedence.
        }
      </style>
      <h1 id="orange-text" class="pink-text blue-text">Hello World!</h1>
+ 
+Inline styles will override all the other style declaration (`body`, `class`, `id`).
+```html
+     <style>
+       body {
+         background-color: black;
+         font-family: monospace;
+         color: green;
+       }
+       #orange-text {
+         color: orange;
+       }
+       .pink-text {
+         color: pink;
+       }
+       .blue-text {
+         color: blue;
+       }
+     </style>
+     <h1 style="color: green" id="orange-text" class="pink-text blue-text">Hello World!</h1>
+```
+The above code will show the text in green.
