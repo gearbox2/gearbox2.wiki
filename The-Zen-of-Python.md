@@ -18,7 +18,7 @@ Although **practicality** beats purity.
 <br>
 Errors should never pass silently.
 <br>
-Unless explicitly silenced.
+Unless **explicitly** silenced.
 <br>
 In the face of ambiguity, refuse the temptation to guess.
 <br>
