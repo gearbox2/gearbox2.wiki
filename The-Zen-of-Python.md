@@ -32,6 +32,6 @@ Although never is often better than *right* now.
 <br>
 If the implementation is hard to explain, it's a bad idea.
 <br>
-If the implementation is easy to explain, it may be a good idea.
+If the implementation is **easy to explain**, it may be a good idea.
 <br>
 **Namespaces** are one honking great idea -- let's do more of those!<br>
