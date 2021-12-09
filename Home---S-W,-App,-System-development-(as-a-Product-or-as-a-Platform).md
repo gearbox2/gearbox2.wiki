@@ -2,7 +2,7 @@
 
 ### [Some design considerations (PmWiki)](https://github.com/gearbox2/gearbox2/wiki/Design-considerations)
 
-### [implementation/coding tips] (https://github.com/gearbox2/gearbox2/wiki/Programming-Code-development-tips-&-good-practices)
+### [implementation/coding tips](https://github.com/gearbox2/gearbox2/wiki/Programming-Code-development-tips-&-good-practices)
 
 ### [more on implementation/coding, using Python as an example](https://github.com/gearbox2/gearbox2/wiki/The-Zen-of-Python)
 
