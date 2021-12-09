@@ -22,7 +22,7 @@ Please follow these guidelines:
   * The Version of the `Trac` software you were using. This can usually be seen in the About page.
   * The Component specifies the _subsystem_ of `Trac` in which the error happened or where the enhancement should be made
   * The Severity is a rough estimation of the impact of the problem or the importance of the enhancement
-  * The Keywords can contain a few important words about the issue, though we tend to use some conventions about the keywords themselves, see TracTicketTriage#Keywords for more details.
+  * The Keywords can contain a few important words about the issue, though we tend to use some conventions about the keywords themselves, see [TracTicketTriage#Keywords](https://github.com/gearbox2/gearbox2/wiki/Issue-keywords---explained) for more details.
 * The following ticket fields should be left empty:
   * The Assign to person will be the developer taking responsibility for the ticket, or the patch contributor if the patch is good enough to be mostly applied as is.
   * The Priority will be arbitrarily set by a Trac developer.
