@@ -27,3 +27,13 @@ Please follow these guidelines:
   * The Assign to person will be the developer taking responsibility for the ticket, or the patch contributor if the patch is good enough to be mostly applied as is.
   * The Priority will be arbitrarily set by a Trac developer.
   * The Milestone will also be set by us after the ticket triage. So it's important to leave the milestone field empty, which is used by us as an indicator that the ticket has not yet been triaged.
+
+#### More on `ticket type` and `ticket description`...
+
+##### Ticket Type
+
+When the ticket is neither about something that requires a modification to the documentation or the code, use the task type.
+
+##### Ticket Description
+
+Only administrators can edit ticket descriptions. They are only edited to fix formatting errors, not the actual content. Occasionally, we may also add editorial notes to not spread misleading information, eg #4297 or to summarize the current status of a long running issue, eg #4132 or #2611. In all cases, it should be quite clear from the formatting what's coming from the original author and what has been annotated afterwards.
