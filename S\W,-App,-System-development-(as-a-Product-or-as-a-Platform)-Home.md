@@ -8,4 +8,8 @@
 
 ### [assumptions, limitations, and exceptions](https://github.com/gearbox2/gearbox2/wiki/Know-your-assumptions,-limitations,-and-exceptions!)
 
-### [issue tracking](https://github.com/gearbox2/gearbox2/wiki/Issue-tracking-(ticketing-system))
+### [issue tracking](https://github.com/gearbox2/gearbox2/wiki/Issue-tracking-(ticketing-system)) 
+* [issue creation](https://github.com/gearbox2/gearbox2/wiki/Guidelines-for-creating-a-new-ticket)
+* [issue triage](https://github.com/gearbox2/gearbox2/wiki/Issue-triaging) 
+* [issue reports](https://github.com/gearbox2/gearbox2/wiki/High-level-overview-categorization-of-issues)
+* [patching](https://github.com/gearbox2/gearbox2/wiki/%22Path-welcome%22-and-Submitting-patches)
