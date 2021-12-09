@@ -59,7 +59,7 @@ Then see how to setup a development environment.
 
 Go ahead and make your changes to the Trac code.
 
-It is a good idea to apply the **CodingStyle** of the Trac project to your changes, so that we won't ask you to rework your changes later on.
+It is a good idea to apply the **[CodingStyle](https://trac.edgewall.org/wiki/TracDev/CodingStyle)** of the Trac project to your changes, so that we won't ask you to rework your changes later on.
 
 Test the changes using `tracd`.
 
